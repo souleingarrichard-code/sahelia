@@ -1,0 +1,13 @@
+/* Version iPhone : le jeu reste dans la zone visible, entre l'encoche et la barre du bas.
+   Derrière l'heure et la batterie, on voit la couleur sombre de l'ambiance. */
+html{background:var(--deep);touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@supports (top:env(safe-area-inset-top)){
+  body{position:fixed;top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);bottom:env(safe-area-inset-bottom,0px);left:env(safe-area-inset-left,0px);height:auto;transform:translateZ(0)}
+}
+button,svg,img{-webkit-touch-callout:none}
+
+/* conseil d'installation, sous le bouton de l'écran d'ouverture (dans Safari seulement) */
+#ouverture.conseil .jouer{bottom:calc(8% + 30px)}
+.astuce{position:absolute;left:16px;right:16px;bottom:10px;margin:0;text-align:center;font-size:.8125rem;line-height:1.35;font-weight:700;color:#cfe8e6;opacity:0;transition:opacity .6s}
+#ouverture.pret .astuce{opacity:1}
+.astuce svg{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.25em}

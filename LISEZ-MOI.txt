@@ -1,0 +1,28 @@
+GARDIENS DE SAHELIA - version iPhone (appli web)
+
+Ce dossier contient tout le jeu. Il s'installe sur l'écran d'accueil d'un iPhone
+et marche sans Internet après la première ouverture.
+
+1. METTRE LE JEU EN LIGNE (une seule fois, gratuit, avec GitHub Pages)
+   - Sur github.com, crée un dépôt public nommé « sahelia ».
+   - Dans le dépôt : « Add file » > « Upload files ».
+     Glisse TOUS les fichiers de ce dossier, puis « Commit changes ».
+   - « Settings » > « Pages » : Source « Deploy from a branch »,
+     branche « main », dossier « / (root) », puis « Save ».
+   - Une à deux minutes plus tard, le jeu est à l'adresse :
+     https://TON-NOM-GITHUB.github.io/sahelia/
+
+2. L'INSTALLER SUR L'IPHONE
+   - Ouvre cette adresse dans Safari.
+   - Touche Partager (sur iOS 26 et plus : d'abord « ••• », puis Partager).
+   - Choisis « Sur l'écran d'accueil », puis « Ajouter ».
+   - Ouvre le jeu une première fois avec Internet. Ensuite, il marche sans.
+
+3. TA PARTIE
+   Elle reste sur le téléphone. Pour la passer d'un appareil à l'autre
+   (Claude, Android, iPhone) : Paramètres > « Copier ma sauvegarde »,
+   puis « Restaurer une sauvegarde » sur l'autre appareil.
+
+4. METTRE À JOUR LE JEU
+   Remplace les fichiers dans le dépôt GitHub. Le téléphone prend
+   la nouvelle version à l'ouverture suivante, avec Internet.
